@@ -1,0 +1,13 @@
+Factory Camera
+      ↓
+Image Collection
+      ↓
+Preprocessing
+      ↓
+CNN Model
+      ↓
+Defect Prediction
+      ↓
+Human Review Dashboard
+      ↓
+Production Decision
